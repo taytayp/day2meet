@@ -1,6 +1,5 @@
-"$schema" = "node_modules/wrangler/config-schema.json"
 name = "day2meet"
-main = "src/main.py"
+main = "src/worker.py"
 
 compatibility_date = "2026-12-10"
 compatibility_flags = [ "python_workers" ]
